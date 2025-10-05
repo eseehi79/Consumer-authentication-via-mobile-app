@@ -40,7 +40,6 @@
         is-active: bool
     }
 )
-
 ;; Session tokens for quick lookup
 (define-map session-tokens
     (buff 32)
