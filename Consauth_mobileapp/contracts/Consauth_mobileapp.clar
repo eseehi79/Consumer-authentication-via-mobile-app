@@ -253,7 +253,6 @@
         )
     )
 )
-
 ;; Deactivate user account
 (define-public (deactivate-account)
     (let
