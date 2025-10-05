@@ -278,7 +278,6 @@
         )
     )
 )
-
 ;; Admin function: force logout user
 (define-public (admin-force-logout (user principal))
     (begin
