@@ -91,7 +91,6 @@
         (err err-session-not-found)
     )
 )
-
 ;; Verify session token
 (define-read-only (verify-session-token (token (buff 32)) (current-time uint))
     (match (map-get? session-tokens token)
