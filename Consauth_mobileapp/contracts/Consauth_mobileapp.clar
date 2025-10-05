@@ -73,7 +73,6 @@
         (err err-user-not-found)
     )
 )
-
 ;; Check if session is valid
 (define-read-only (is-session-valid (user principal) (current-time uint))
     (match (map-get? sessions user)
