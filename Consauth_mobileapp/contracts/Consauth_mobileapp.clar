@@ -122,7 +122,6 @@
 )
 
 ;; Public functions
-
 ;; Register new user
 (define-public (register-user (username (string-ascii 50)) (password-hash (buff 32)) (current-time uint))
     (let
