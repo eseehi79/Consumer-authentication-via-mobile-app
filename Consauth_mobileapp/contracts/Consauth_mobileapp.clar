@@ -235,7 +235,6 @@
         )
     )
 )
-
 ;; Update password
 (define-public (update-password (old-password-hash (buff 32)) (new-password-hash (buff 32)))
     (let
