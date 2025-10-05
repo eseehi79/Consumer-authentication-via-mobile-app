@@ -193,7 +193,6 @@
         )
     )
 )
-
 ;; Refresh session
 (define-public (refresh-session (current-time uint))
     (let
