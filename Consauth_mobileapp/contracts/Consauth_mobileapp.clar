@@ -142,7 +142,6 @@
         )
     )
 )
-
 ;; Authenticate user and create session
 (define-public (authenticate (password-hash (buff 32)) (device-id (string-ascii 100)) (current-time uint))
     (let
